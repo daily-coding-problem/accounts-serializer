@@ -1,9 +1,21 @@
-# Accounts Serializer
+<h1>
+  <img src="brand/logo.svg" width="44" height="44" align="absmiddle" alt=""> Accounts Serializer
+</h1>
 
-[![License: PolyForm Shield 1.0.0](https://img.shields.io/badge/License-PolyForm%20Shield%201.0.0-blue.svg)](https://polyformproject.org/licenses/shield/1.0.0/)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=Docker&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="brand/banner.png">
+    <img src="brand/banner.gif" width="800" alt="Accounts Serializer: several accounts and two sign-in types go into one encoded TEST_ACCOUNTS value, with passwords and secrets shown as dots.">
+  </picture>
+</p>
+
+<p>
+  <a href="accounts_serializer.py"><img src="https://img.shields.io/badge/Python-script-DDD7F4?style=flat-square&amp;labelColor=211B42&amp;logo=python&amp;logoColor=DDD7F4" alt="Written in Python"></a>
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/Poetry-dependencies-DDD7F4?style=flat-square&amp;labelColor=211B42&amp;logo=poetry&amp;logoColor=DDD7F4" alt="Dependencies managed with Poetry"></a>
+  <a href="Dockerfile"><img src="https://img.shields.io/badge/Docker-run-DDD7F4?style=flat-square&amp;labelColor=211B42&amp;logo=docker&amp;logoColor=DDD7F4" alt="Runs in Docker"></a>
+  <a href=".flox/env/manifest.toml"><img src="https://img.shields.io/badge/Flox-test%20env-DDD7F4?style=flat-square&amp;labelColor=211B42" alt="Tested in a Flox environment"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/PolyForm%20Shield%201.0.0-license-DDD7F4?style=flat-square&amp;labelColor=211B42" alt="PolyForm Shield 1.0.0 license"></a>
+</p>
 
 This program is used to produce the secret `TEST_ACCOUNTS` used by the [chatgpt-scraper](https://github.com/daily-coding-problem/chatgpt-scraper). `TEST_ACCOUNTS` is a dictionary of the form:
 

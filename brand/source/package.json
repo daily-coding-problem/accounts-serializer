@@ -1,0 +1,6 @@
+{
+  "name": "accounts-serializer-banner",
+  "private": true,
+  "scripts": { "build": "node build.js" },
+  "dependencies": { "geist": "1.7.0", "puppeteer-core": "24.43.1" }
+}

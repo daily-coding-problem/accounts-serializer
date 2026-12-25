@@ -28,13 +28,16 @@ function run() {
   const start = out.indexOf('New data:') + 1;
   const end = out.indexOf('Base64 Encoded Serialized Data:') - 1;
   const encoded = out[out.length - 1];
-  return { accounts: JSON.parse(out.slice(start, end).join('\n')), json: out.slice(start, end), encoded };
+  return { json: out.slice(start, end), encoded };
 }
 
 // Base64 is readable, so only the characters that encode bytes before the first password are shown.
 function safePrefix(encoded) {
   const bytes = Buffer.from(encoded, 'base64');
-  const first = Math.min(...HIDDEN.map((v) => bytes.indexOf(v)).filter((i) => i >= 0));
+  const found = HIDDEN.map((v) => bytes.indexOf(v));
+  // A value that cannot be located means the encoding changed, so no prefix is known to be safe.
+  if (found.includes(-1)) throw new Error('cannot locate every password and secret in the encoded value');
+  const first = Math.min(...found);
   return encoded.slice(0, Math.floor(first / 3) * 4);
 }
 

@@ -99,3 +99,13 @@ docker run --rm --env-file .env accounts_serializer \
 ```
 
 This will allow you to generate the `TEST_ACCOUNTS` environment variable in a consistent and reproducible way.
+
+## Test
+
+The test suite runs locally with [Bellows](https://github.com/cinderwood-labs/bellows) on Python 3.12, through the Flox environment in `.flox/`:
+
+```shell
+bellows verify --repository daily-coding-problem/accounts-serializer --base origin/main --profile local
+```
+
+The repository has no hosted workflow; this command is its check.

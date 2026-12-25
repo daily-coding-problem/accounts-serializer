@@ -1,0 +1,7 @@
+schema-version = "1.19.0"
+
+[install]
+uv.pkg-path = "uv"
+
+[options]
+systems = ["aarch64-darwin", "aarch64-linux", "x86_64-linux"]

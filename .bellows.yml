@@ -1,0 +1,12 @@
+# Local checks run by Bellows, the local check runner the maintainers use. There are no hosted workflows.
+version: 1
+
+secrets:
+  mode: none
+
+profiles:
+  local:
+    executor: flox
+    checks:
+      test:
+        argv: [uv, run, --managed-python, --no-project, --python, "3.12", python, -m, unittest, discover, -s, tests]

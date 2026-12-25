@@ -72,11 +72,11 @@ function items({ json, encoded }) {
   ];
 }
 
-const font = (file) => `file://${encodeURI(path.join(path.dirname(require.resolve('geist/font/sans')), 'fonts', file))}`;
+const font = (file) => `file://${encodeURI(path.join(path.dirname(require.resolve('@fontsource-variable/geist/package.json')), '..', file))}`;
 
 const css = `
-@font-face{font-family:Geist;src:url(${font('geist-sans/Geist-Variable.woff2')});font-weight:100 900}
-@font-face{font-family:GM;src:url(${font('geist-mono/GeistMono-Variable.woff2')});font-weight:100 900}
+@font-face{font-family:Geist;src:url(${font('geist/files/geist-latin-wght-normal.woff2')});font-weight:100 900}
+@font-face{font-family:GM;src:url(${font('geist-mono/files/geist-mono-latin-wght-normal.woff2')});font-weight:100 900}
 *{box-sizing:border-box;margin:0;padding:0}
 body{width:${W}px;height:${H}px;background:#F7F5FF;color:#211B42;font-family:Geist;overflow:hidden;position:relative;-webkit-font-smoothing:antialiased}
 .edge{position:absolute;left:0;top:0;bottom:0;width:16px;background:#5145DD}

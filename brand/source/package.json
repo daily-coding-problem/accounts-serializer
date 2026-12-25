@@ -1,6 +1,12 @@
 {
   "name": "accounts-serializer-banner",
   "private": true,
-  "scripts": { "build": "node build.js" },
-  "dependencies": { "geist": "1.7.0", "puppeteer-core": "24.43.1" }
+  "scripts": {
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "6.0.0",
+    "@fontsource-variable/geist-mono": "6.0.0",
+    "puppeteer-core": "24.43.1"
+  }
 }

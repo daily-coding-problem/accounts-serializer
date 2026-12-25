@@ -17,8 +17,11 @@ class SerializedAccounts(unittest.TestCase):
             capture_output=True, text=True, check=True, env={},
         ).stdout
         accounts = json.loads(base64.b64decode(out.strip().splitlines()[-1]))
-        self.assertEqual(accounts["two@example.com"]["provider"], "google")
-        self.assertEqual(accounts["one@example.com"]["password"], "made-up-1")
+        first, second = accounts["one@example.com"], accounts["two@example.com"]
+        self.assertEqual((first["provider"], first["password"]), ("basic", "made-up-1"))
+        self.assertEqual(first["secret"]["basic"], "AAAA")
+        self.assertEqual((second["provider"], second["password"]), ("google", "made-up-2"))
+        self.assertEqual(second["secret"]["google"], "BBBB")
 
 
 if __name__ == "__main__":

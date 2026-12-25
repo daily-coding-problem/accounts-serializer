@@ -1,4 +1,4 @@
-# Local checks run by Bellows (https://github.com/cinderwood-labs/bellows). There are no hosted workflows.
+# Local checks run by Bellows, the local check runner the maintainers use. There are no hosted workflows.
 version: 1
 
 secrets:

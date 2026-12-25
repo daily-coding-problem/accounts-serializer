@@ -102,7 +102,7 @@ This will allow you to generate the `TEST_ACCOUNTS` environment variable in a co
 
 ## Test
 
-The test suite runs locally with [Bellows](https://github.com/cinderwood-labs/bellows) on Python 3.12, through the Flox environment in `.flox/`:
+The test suite runs locally on Python 3.12 with Bellows, the local check runner the maintainers use. The command needs both Bellows and [Flox](https://flox.dev) installed, and runs the environment in `.flox/`:
 
 ```shell
 bellows verify --repository daily-coding-problem/accounts-serializer --base origin/main --profile local

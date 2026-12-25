@@ -3,15 +3,10 @@
   "manifest": {
     "schema-version": "1.19.0",
     "install": {
-      "git": {
-        "pkg-path": "git"
-      },
       "uv": {
         "pkg-path": "uv"
       }
     },
-    "hook": {},
-    "profile": {},
     "options": {
       "systems": [
         "aarch64-darwin",
@@ -21,104 +16,6 @@
     }
   },
   "packages": [
-    {
-      "attr_path": "git",
-      "broken": false,
-      "derivation": "/nix/store/5pv23n7mhi0cc5h0wwmmjkk98db61178-git-2.56.1.drv",
-      "description": "Distributed version control system",
-      "install_id": "git",
-      "license": "GPL-2.0-only",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-      "name": "git-2.56.1",
-      "pname": "git",
-      "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-      "rev_count": 1143916,
-      "rev_date": "2026-12-16T22:32:21Z",
-      "scrape_date": "2026-12-18T05:53:25.647808Z",
-      "stabilities": [
-        "unstable",
-        "staging"
-      ],
-      "unfree": false,
-      "version": "2.56.1",
-      "outputs_to_install": [
-        "out",
-        "out"
-      ],
-      "outputs": {
-        "doc": "/nix/store/l5xdxldsf2rw669b7armf6klfi66gvpw-git-2.56.1-doc",
-        "out": "/nix/store/348mivsp9dx5q2mxc1244ah7gqzd3mkk-git-2.56.1"
-      },
-      "system": "aarch64-darwin",
-      "group": "toplevel",
-      "priority": 5
-    },
-    {
-      "attr_path": "git",
-      "broken": false,
-      "derivation": "/nix/store/n5rf3ihqxhy7by3lfvqk71b2bkb8if16-git-2.56.1.drv",
-      "description": "Distributed version control system",
-      "install_id": "git",
-      "license": "GPL-2.0-only",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-      "name": "git-2.56.1",
-      "pname": "git",
-      "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-      "rev_count": 1143916,
-      "rev_date": "2026-12-16T22:32:21Z",
-      "scrape_date": "2026-12-18T06:23:53.826693Z",
-      "stabilities": [
-        "unstable",
-        "staging"
-      ],
-      "unfree": false,
-      "version": "2.56.1",
-      "outputs_to_install": [
-        "out",
-        "out"
-      ],
-      "outputs": {
-        "debug": "/nix/store/8l6ax9a786nc3kyvjym0vv6wbpkkr2nq-git-2.56.1-debug",
-        "doc": "/nix/store/wwbx1925f6c5m64s374gms3mj2ivvw52-git-2.56.1-doc",
-        "out": "/nix/store/a19nll1xma72xfjjpnkn6637hykl7w55-git-2.56.1"
-      },
-      "system": "aarch64-linux",
-      "group": "toplevel",
-      "priority": 5
-    },
-    {
-      "attr_path": "git",
-      "broken": false,
-      "derivation": "/nix/store/2mk8s494rb8sl6nsvc63m35m6qz9ybqz-git-2.56.1.drv",
-      "description": "Distributed version control system",
-      "install_id": "git",
-      "license": "GPL-2.0-only",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-      "name": "git-2.56.1",
-      "pname": "git",
-      "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-      "rev_count": 1143916,
-      "rev_date": "2026-12-16T22:32:21Z",
-      "scrape_date": "2026-12-18T06:57:00.586454Z",
-      "stabilities": [
-        "unstable",
-        "staging"
-      ],
-      "unfree": false,
-      "version": "2.56.1",
-      "outputs_to_install": [
-        "out",
-        "out"
-      ],
-      "outputs": {
-        "debug": "/nix/store/iwn9hbvhlchfm8v980jsq0jk3rmv62rm-git-2.56.1-debug",
-        "doc": "/nix/store/z86w3jlr0l41gg6ssnpdqaxj8mbxg6ss-git-2.56.1-doc",
-        "out": "/nix/store/b532kbnryf5cnyzrvbwvrzw0qp14vq5y-git-2.56.1"
-      },
-      "system": "x86_64-linux",
-      "group": "toplevel",
-      "priority": 5
-    },
     {
       "attr_path": "uv",
       "broken": false,

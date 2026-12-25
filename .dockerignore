@@ -1,0 +1,10 @@
+# Everything is left out unless named here, so a new local file, such as a copy of .env, never reaches the image.
+*
+
+!accounts_serializer.py
+!pyproject.toml
+!poetry.lock
+# poetry install stops when the readme pyproject.toml names is missing.
+!README.md
+# The license asks that every copy carries its terms.
+!LICENSE

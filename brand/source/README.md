@@ -9,3 +9,5 @@ It needs Node 22.12+, Python 3.12, FFmpeg and Google Chrome. Set `CHROME` to use
 npm ci
 npm run build
 ```
+
+The Libre Franklin font is under the SIL Open Font License, in `LibreFranklin-OFL.txt`.

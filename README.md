@@ -10,11 +10,11 @@
 </p>
 
 <p>
-  <a href="accounts_serializer.py"><img src="https://img.shields.io/badge/Python-script-DDD7F4?style=flat-square&amp;labelColor=211B42&amp;logo=python&amp;logoColor=DDD7F4" alt="Written in Python"></a>
-  <a href="pyproject.toml"><img src="https://img.shields.io/badge/Poetry-dependencies-DDD7F4?style=flat-square&amp;labelColor=211B42&amp;logo=poetry&amp;logoColor=DDD7F4" alt="Dependencies managed with Poetry"></a>
-  <a href="Dockerfile"><img src="https://img.shields.io/badge/Docker-run-DDD7F4?style=flat-square&amp;labelColor=211B42&amp;logo=docker&amp;logoColor=DDD7F4" alt="Runs in Docker"></a>
-  <a href=".flox/env/manifest.toml"><img src="https://img.shields.io/badge/Flox-test%20env-DDD7F4?style=flat-square&amp;labelColor=211B42" alt="Tested in a Flox environment"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/PolyForm%20Shield%201.0.0-license-DDD7F4?style=flat-square&amp;labelColor=211B42" alt="PolyForm Shield 1.0.0 license"></a>
+  <a href="accounts_serializer.py"><img src="https://img.shields.io/badge/Python-script-FFCDB8?style=flat-square&amp;labelColor=17121F&amp;logo=python&amp;logoColor=FFCDB8" alt="Written in Python"></a>
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/Poetry-dependencies-FFCDB8?style=flat-square&amp;labelColor=17121F&amp;logo=poetry&amp;logoColor=FFCDB8" alt="Dependencies managed with Poetry"></a>
+  <a href="Dockerfile"><img src="https://img.shields.io/badge/Docker-run-FFCDB8?style=flat-square&amp;labelColor=17121F&amp;logo=docker&amp;logoColor=FFCDB8" alt="Runs in Docker"></a>
+  <a href=".flox/env/manifest.toml"><img src="https://img.shields.io/badge/Flox-test%20env-FFCDB8?style=flat-square&amp;labelColor=17121F" alt="Tested in a Flox environment"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/PolyForm%20Shield%201.0.0-license-FFCDB8?style=flat-square&amp;labelColor=17121F" alt="PolyForm Shield 1.0.0 license"></a>
 </p>
 
 This program is used to produce the secret `TEST_ACCOUNTS` used by the [chatgpt-scraper](https://github.com/daily-coding-problem/chatgpt-scraper). `TEST_ACCOUNTS` is a dictionary of the form:

@@ -9,12 +9,15 @@ const OUT = path.join(__dirname, 'out');
 const W = 1600;
 const H = 800;
 
-// Made-up accounts on a reserved domain. The script gives every --secrets entry to every account.
+// Made-up accounts on a reserved domain, with one list of secrets for each account.
 const EMAILS = ['ada@example.com', 'alan@example.com'];
 const PASSWORDS = ['made-up-password-1', 'made-up-password-2'];
 const PROVIDERS = ['basic', 'google'];
-const SECRETS = ['google:MADEUPSECRETONE', 'chatgpt:MADEUPSECRETTWO'];
-const HIDDEN = [...PASSWORDS, ...SECRETS.map((s) => s.split(':')[1])];
+const SECRETS = [
+  ['google:MADEUPSECRETONE', 'chatgpt:MADEUPSECRETTWO'],
+  ['google:MADEUPSECRETSIX', 'chatgpt:MADEUPSECRETTEN'],
+];
+const HIDDEN = [...PASSWORDS, ...SECRETS.flat().map((s) => s.split(':')[1])];
 const DOTS = '••••••••';
 
 function run() {
@@ -22,7 +25,7 @@ function run() {
   const out = execFileSync(
     process.env.PYTHON || 'python3',
     ['accounts_serializer.py', '--emails', ...EMAILS, '--passwords', ...PASSWORDS,
-      '--providers', ...PROVIDERS, '--secrets', ...SECRETS],
+      '--providers', ...PROVIDERS, ...SECRETS.flatMap((own) => ['--secrets', ...own])],
     { cwd: ROOT, env: { PATH: process.env.PATH }, encoding: 'utf8' },
   ).trimEnd().split('\n');
   const start = out.indexOf('New data:') + 1;

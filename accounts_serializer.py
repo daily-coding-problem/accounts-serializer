@@ -22,11 +22,17 @@ def main():
     parser.add_argument("--emails", nargs='+', required=True, help="User emails separated by space.")
     parser.add_argument("--passwords", nargs='+', required=True, help="User passwords separated by space.")
     parser.add_argument("--providers", nargs='+', required=True, help="User authentication providers separated by space.")
-    parser.add_argument("--secrets", nargs='+', required=True, help="User secrets separated by space, formatted as 'provider:secret'.")
+    parser.add_argument("--secrets", nargs='*', action='append', required=True,
+                        help="One user's secrets separated by space, formatted as 'provider:secret'. Repeat --secrets "
+                             "once for each email, in the same order, and leave it empty for a user without secrets.")
     args = parser.parse_args()
 
     if not (len(args.emails) == len(args.passwords) == len(args.providers)):
         raise ValueError("The number of emails, passwords, and providers should match.")
+
+    if len(args.secrets) != len(args.emails):
+        raise ValueError(f"Repeat --secrets once for each email, in the same order: got {len(args.emails)} emails "
+                         f"and {len(args.secrets)} --secrets.")
 
     for email in args.emails:
         validate_email(email)
@@ -44,7 +50,7 @@ def main():
 
     print_dictionary("Current data:", accounts)
 
-    for email, password, provider in zip(args.emails, args.passwords, args.providers):
+    for email, password, provider, secrets in zip(args.emails, args.passwords, args.providers, args.secrets):
         if email not in accounts:
             accounts[email] = {'provider': provider, 'password': password, 'secret': {}}
         else:
@@ -52,7 +58,7 @@ def main():
             accounts[email]['password'] = password
 
         # Handle secrets
-        for secret in args.secrets:
+        for secret in secrets:
             provider_name, secret_value = secret.split(':')
             accounts[email]['secret'][provider_name] = secret_value
 

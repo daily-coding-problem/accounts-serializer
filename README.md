@@ -66,8 +66,13 @@ poetry run python accounts_serializer.py \
     --emails test@company.com user@anothercompany.com \
     --passwords password123 userpassword456 \
     --providers basic basic \
-    --secrets google:google-secret-abc chatgpt:chatgpt-secret-xyz github:github-secret-123 aws:aws-secret-789
+    --secrets google:google-secret-abc chatgpt:chatgpt-secret-xyz \
+    --secrets github:github-secret-123 aws:aws-secret-789
 ```
+
+Repeat `--secrets` once for each email, in the same order as `--emails`. Each account gets only the secrets in its own `--secrets`, so two accounts can each have a secret for the same provider. For an account without secrets, pass `--secrets` with nothing after it.
+
+If `TEST_ACCOUNTS` is already set, the script adds to the accounts in it, and an account keeps the secrets it already has. To start from nothing, unset it, or take it out of `.env` when you use Docker.
 
 ### Example Output
 
@@ -107,7 +112,8 @@ docker run --rm --env-file .env accounts_serializer \
     --emails test@company.com user@anothercompany.com \
     --passwords password123 userpassword456 \
     --providers basic basic \
-    --secrets google:google-secret-abc chatgpt:chatgpt-secret-xyz github:github-secret-123 aws:aws-secret-789
+    --secrets google:google-secret-abc chatgpt:chatgpt-secret-xyz \
+    --secrets github:github-secret-123 aws:aws-secret-789
 ```
 
 This will allow you to generate the `TEST_ACCOUNTS` environment variable in a consistent and reproducible way.
